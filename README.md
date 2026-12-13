@@ -14,14 +14,14 @@ Auto-generated Java model classes for the Shopware Store API, providing type-saf
 <dependency>
     <groupId>de.codebarista</groupId>
     <artifactId>shopware-model</artifactId>
-    <version>0.0.4</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```gradle
-implementation 'de.codebarista:shopware-model:0.0.4'
+implementation 'de.codebarista:shopware-model:0.1.0'
 ```
 
 ## Package Structure
@@ -62,6 +62,9 @@ ensuring compatibility with the Shopware Store API.
 
 ## Dependencies
 
+These are compile-only here and must be provided by the consuming project:
+
+- Jackson 3 (`tools.jackson.core:jackson-databind`)
 - Jakarta Annotations API
 - Jackson Databind Nullable (optional)
 
