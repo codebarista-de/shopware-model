@@ -1,7 +1,7 @@
 package de.codebarista.shopware.model.core;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 
 public class DocumentConfig {
     @JsonProperty("name")

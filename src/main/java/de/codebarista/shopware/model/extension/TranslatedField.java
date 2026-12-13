@@ -1,6 +1,6 @@
 package de.codebarista.shopware.model.extension;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import jakarta.annotation.Nonnull;
 import jakarta.annotation.Nullable;
 
@@ -14,8 +14,8 @@ public class TranslatedField {
             return defaultValue;
         }
         JsonNode translation = translated.get(property);
-        if (translation.isTextual()) {
-            return translation.asText();
+        if (translation.isString()) {
+            return translation.asString();
         }
         // TODO: Implement case were there are multiple translations
         return defaultValue;
