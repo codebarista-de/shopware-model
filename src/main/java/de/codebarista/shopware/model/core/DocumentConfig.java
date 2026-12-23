@@ -8,6 +8,15 @@ public class DocumentConfig {
     private String name;
     @JsonProperty("documentNumber")
     private String documentNumber;
+    /**
+     * The date printed on the document, which can differ from the time the document entity was created.
+     * <p>
+     * Kept as the raw string because Shopware does not normalize it: the administration sends an ISO 8601
+     * timestamp ("2025-01-10T18:51:17.622Z"), while Shopware itself falls back to its storage format, in UTC
+     * and without an offset ("2025-01-10 18:51:17.622"). API clients can send any other date string.
+     */
+    @JsonProperty("documentDate")
+    private String documentDate;
     @JsonProperty("companyName")
     private String companyName;
     /**
@@ -78,6 +87,13 @@ public class DocumentConfig {
      */
     public String getDocumentNumber() {
         return documentNumber;
+    }
+
+    /**
+     * Gets the {@link #documentDate}.
+     */
+    public String getDocumentDate() {
+        return documentDate;
     }
 
     /**
