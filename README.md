@@ -14,14 +14,14 @@ Auto-generated Java model classes for the Shopware Store API, providing type-saf
 <dependency>
     <groupId>de.codebarista</groupId>
     <artifactId>shopware-model</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```gradle
-implementation 'de.codebarista:shopware-model:0.1.0'
+implementation 'de.codebarista:shopware-model:0.1.1'
 ```
 
 ## Package Structure
